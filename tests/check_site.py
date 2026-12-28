@@ -33,7 +33,10 @@ public = [ROOT / 'index.html', ROOT / '404.html', ROOT / 'main/inicio.html',
           ROOT / 'main/sobre.html', ROOT / 'main/novidades.html', ROOT / 'main/capyoscar.html']
 public += sorted((ROOT / 'articles').glob('*.html'))
 public += sorted((ROOT / 'main').glob('jornal*.html'))
-public += sorted((ROOT / 'wiki').glob('*.html'))
+public += sorted(page for page in (ROOT / 'wiki').glob('*.html') if page.name != 'arcade.html')
+redirect = (ROOT / 'wiki/arcade.html').read_text(encoding='utf-8')
+assert 'http-equiv="refresh"' in redirect and BASE + '/wiki/minigames.html' in redirect
+assert (ROOT / 'wiki/minigames.html').exists()
 assert len(public) >= 48, f"Páginas ausentes: {len(public)}"
 for page in public:
     source = page.read_text(encoding='utf-8')
