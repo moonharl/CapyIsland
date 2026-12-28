@@ -50,7 +50,17 @@ A ilha conta com mais de 150 novas estruturas, desde casas abandonadas até masm
 
 ## Lista de biomas
 
-Abaixo consta todos os biomas que a ilha modifica e adiciona.
+Além dos biomas do Minecraft, a ilha possui regiões próprias e modificações nos oceanos, florestas, desertos e cavernas.
+
+- [Aether]({{ '/wiki/aether.html' | relative_url }}) — arquipélagos flutuantes acima das nuvens.
+- [Abyssal]({{ '/wiki/abyssal.html' | relative_url }}) — fossas oceânicas, formações rochosas e bases submarinas.
+- [Candy]({{ '/wiki/candy.html' | relative_url }}) — bioma de doces (em desenvolvimento).
+- [Hollow]({{ '/wiki/hollow.html' | relative_url }}) — cavernas sombrias sob o deserto (em desenvolvimento).
+- Florestas salpicadas, cânions de cascalho e cavernas magnéticas também fazem parte da geração personalizada.
+
+<aside class="wiki-callout warning" markdown="1">
+<b>Atenção!</b> A nova geração aparece em regiões ainda não exploradas. Áreas que já foram geradas não serão automaticamente substituídas.
+</aside>
 
 <details class="wiki-details" markdown="1">
 <summary><span class="wiki-tone wiki-green-bg"><code>🌳</code></span><b> Fotos diversas</b></summary>
@@ -77,5 +87,3 @@ Abaixo consta todos os biomas que a ilha modifica e adiciona.
 
 <a href="{{ '/assets/wiki/1541933.webp' | relative_url }}"><img loading="lazy" src="{{ '/assets/wiki/1541933.webp' | relative_url }}" alt="Captura de tela da geração de mundo"></a>
 </details>
-
-A descrição individual dos biomas está em revisão.

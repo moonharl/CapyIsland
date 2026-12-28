@@ -13,6 +13,83 @@
         "path": "/wiki/protecao-do-lobby.html",
         "icon": "🛟",
         "status": ""
+      },
+      {
+        "title": "Perfil",
+        "path": "/wiki/perfil.html",
+        "icon": "&#xF154;",
+        "status": ""
+      },
+      {
+        "title": "C-Mail",
+        "path": "/wiki/c-mail.html",
+        "icon": "&#xF10D;",
+        "status": ""
+      },
+      {
+        "title": "TroCapy",
+        "path": "/wiki/trocapy.html",
+        "icon": "&#xF10E;",
+        "status": ""
+      },
+      {
+        "title": "Economia e lojas",
+        "path": "/wiki/economia-e-lojas.html",
+        "icon": "&#xF156;",
+        "status": ""
+      },
+      {
+        "title": "Waypoints",
+        "path": "/wiki/waypoints.html",
+        "icon": "📍",
+        "status": ""
+      }
+    ]
+  },
+  {
+    "title": "Vida na ilha",
+    "items": [
+      {
+        "title": "Moradores",
+        "path": "/wiki/moradores.html",
+        "icon": "&#xF150;",
+        "status": ""
+      },
+      {
+        "title": "Cubitos",
+        "path": "/wiki/cubitos.html",
+        "icon": "🧊",
+        "status": ""
+      },
+      {
+        "title": "Oráculo do Pietro",
+        "path": "/wiki/oraculo-do-pietro.html",
+        "icon": "🔮",
+        "status": ""
+      },
+      {
+        "title": "Minigames",
+        "path": "/wiki/minigames.html",
+        "icon": "🎮",
+        "status": "Em revisão"
+      },
+      {
+        "title": "Arcade",
+        "path": "/wiki/arcade.html",
+        "icon": "🎮",
+        "status": ""
+      },
+      {
+        "title": "Cosméticos",
+        "path": "/wiki/cosmeticos.html",
+        "icon": "✨",
+        "status": ""
+      },
+      {
+        "title": "Eventos",
+        "path": "/wiki/eventos.html",
+        "icon": "🎁",
+        "status": ""
       }
     ]
   },
@@ -41,13 +118,49 @@
         "title": "Coletáveis",
         "path": "/wiki/coletaveis.html",
         "icon": "🪙",
-        "status": "Em revisão"
+        "status": ""
       },
       {
         "title": "Pacotes",
         "path": "/wiki/pacotes.html",
         "icon": "📦",
-        "status": "Em revisão"
+        "status": ""
+      },
+      {
+        "title": "Pincéis de tinta",
+        "path": "/wiki/pinceis-de-tinta.html",
+        "icon": "🖌️",
+        "status": ""
+      },
+      {
+        "title": "Cores da ilha",
+        "path": "/wiki/cores-da-ilha.html",
+        "icon": "🎨",
+        "status": ""
+      },
+      {
+        "title": "Mobílias e decoração",
+        "path": "/wiki/mobilias-e-decoracao.html",
+        "icon": "🪑",
+        "status": ""
+      },
+      {
+        "title": "Armazenamento",
+        "path": "/wiki/armazenamento.html",
+        "icon": "🗄️",
+        "status": ""
+      },
+      {
+        "title": "Arqueologia",
+        "path": "/wiki/arqueologia.html",
+        "icon": "🏺",
+        "status": ""
+      },
+      {
+        "title": "Bancadas de trabalho",
+        "path": "/wiki/bancadas-de-trabalho.html",
+        "icon": "🛠️",
+        "status": ""
       }
     ]
   },
@@ -59,6 +172,42 @@
         "path": "/wiki/geracao-de-mundo.html",
         "icon": "🗺️",
         "status": ""
+      },
+      {
+        "title": "Aether",
+        "path": "/wiki/aether.html",
+        "icon": "☁️",
+        "status": ""
+      },
+      {
+        "title": "Abyssal",
+        "path": "/wiki/abyssal.html",
+        "icon": "🌊",
+        "status": ""
+      },
+      {
+        "title": "Candy",
+        "path": "/wiki/candy.html",
+        "icon": "🍬",
+        "status": "Em desenvolvimento"
+      },
+      {
+        "title": "Hollow",
+        "path": "/wiki/hollow.html",
+        "icon": "🕯️",
+        "status": "Em desenvolvimento"
+      },
+      {
+        "title": "Criaturas",
+        "path": "/wiki/criaturas.html",
+        "icon": "🦜",
+        "status": ""
+      },
+      {
+        "title": "Bosses",
+        "path": "/wiki/bosses.html",
+        "icon": "⚔️",
+        "status": ""
       }
     ]
   },
@@ -69,7 +218,7 @@
         "title": "Interface",
         "path": "/wiki/interface.html",
         "icon": "🧭",
-        "status": "Em revisão"
+        "status": ""
       },
       {
         "title": "Lenhador",
@@ -99,7 +248,13 @@
         "title": "Nametags",
         "path": "/wiki/nametags.html",
         "icon": "🏷️",
-        "status": "Em revisão"
+        "status": ""
+      },
+      {
+        "title": "Efeitos ambientais",
+        "path": "/wiki/efeitos-ambientais.html",
+        "icon": "🌤️",
+        "status": ""
       }
     ]
   }
