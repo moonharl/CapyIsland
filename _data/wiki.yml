@@ -74,13 +74,13 @@
       {
         "title": "Lenhador",
         "path": "/wiki/lenhador.html",
-        "icon": "🪓",
+        "icon": "&#xF166;",
         "status": ""
       },
       {
         "title": "Minerador",
         "path": "/wiki/minerador.html",
-        "icon": "⛏️",
+        "icon": "&#xF164;",
         "status": ""
       },
       {
@@ -92,7 +92,7 @@
       {
         "title": "Escavador",
         "path": "/wiki/escavador.html",
-        "icon": "🕳️",
+        "icon": "&#xF165;",
         "status": ""
       },
       {
