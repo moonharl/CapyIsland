@@ -1,0 +1,21 @@
+---
+layout: default
+title: Novidades
+section: noticias
+---
+<section class="archive-page">
+  <h1>NOVIDADES DA ILHA</h1>
+  {% assign updates = site.pages | where: 'layout', 'article' | sort: 'published_on' | reverse %}
+  <div class="archive-grid">
+    {% for update in updates %}
+    <a class="archive-card" href="{{ update.url | relative_url }}">
+      <img src="{{ update.image | escape }}" alt="" loading="lazy">
+      <div class="archive-copy">
+        <p class="archive-date">{{ update.published_on | date: '%d/%m/%Y' }}</p>
+        <h2>{{ update.title | escape }}</h2>
+        <p>{{ update.subtitle | escape }}</p>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+</section>

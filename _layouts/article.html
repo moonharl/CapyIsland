@@ -1,0 +1,21 @@
+---
+layout: default
+theme: paper
+section: noticias
+---
+<article class="update">
+  <img class="update-hero" src="{{ page.image | escape }}" alt="" fetchpriority="high">
+  <header class="update-heading">
+    <span class="category">{{ page.category | escape }}</span>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="subtitle">{{ page.subtitle | escape }}</p>
+  </header>
+  <div class="prose update-content">
+    {{ content }}
+  </div>
+  <div class="article-meta">
+    <p>Escrito por: {{ page.author | escape }}</p>
+    <p>Publicado em: {{ page.published_on | date: '%d/%m/%Y' }}</p>
+    <a class="pixel-button" href="{{ '/main/novidades.html' | relative_url }}">Todas as novidades</a>
+  </div>
+</article>

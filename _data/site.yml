@@ -1,0 +1,20 @@
+copyright_start: 2018
+copyright_end: 2026
+wiki: "https://gem-fireplace-d45.notion.site/Capy-Island-WIKI-83bd8ea4a49c835eb4ce01d0bb089153?pvs=149"
+navigation:
+  - label: Início
+    url: /main/inicio.html
+    section: home
+  - label: Jornal
+    url: /main/jornal.html
+    section: jornal
+  - label: Novidades
+    url: /main/novidades.html
+    section: noticias
+  - label: Sobre
+    url: /main/sobre.html
+    section: sobre
+social:
+  - label: Twitter
+    url: https://twitter.com/IslandCapy
+    icon: twitter.png

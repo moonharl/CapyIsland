@@ -1,0 +1,14 @@
+<header class="site-header">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <a class="brand" href="{{ '/main/inicio.html' | relative_url }}" aria-label="Capy Island — início">
+    <img src="{{ '/ER-32px.png' | relative_url }}" width="32" height="32" alt="">
+    <span>CAPY ISLAND</span>
+  </a>
+  <nav class="site-nav" aria-label="Navegação principal">
+    {% for item in site.data.site.navigation %}
+      <a href="{{ item.url | relative_url }}"{% if page.section == item.section or layout.section == item.section %} aria-current="page"{% endif %}>{{ item.label }}</a>
+    {% endfor %}
+    <a href="{{ site.data.site.wiki | escape }}">Wiki</a>
+  </nav>
+  <button class="sound-toggle" type="button" aria-pressed="true" hidden>Som: ligado</button>
+</header>
