@@ -15,7 +15,7 @@ Site do projeto pessoal de Realms. Desenvolvido em HTML, CSS, JavaScript e Jekyl
 | `assets/js/site.js` | Som da interface e carrosséis |
 | `articles/*.html` | Conteúdo de novidades e avisos |
 | `main/jornal*.html` | Edições do jornal |
-| `main/css/v.css`, `minenautica.css`, `loja.css`, `internal/` | Páginas especiais/ARG, separadas do site público |
+| `_layouts/special.html`, `assets/css/special.css`, `assets/js/special.js`, `internal/` | Páginas especiais/ARG, separadas do site público |
 
 ## Publicar uma notícia
 
@@ -46,4 +46,8 @@ Antes de substituir `main/jornal.html`, copie seu conteúdo para um arquivo `mai
 
 O site precisa da etapa de renderização Jekyll (não basta abrir os HTMLs diretamente). Com Ruby e Jekyll instalados, rode `jekyll serve --baseurl /CapyIsland` e abra `http://localhost:4000/CapyIsland/`. O workflow existente publica automaticamente após alterações em `main`.
 
-O som breve da interface é sintetizado localmente por Web Audio, sem copiar arquivos de jogos. Pode ser desligado pelo menu e a preferência é salva no navegador. Os carrosséis são manuais e respeitam navegação por teclado e redução de movimentos.
+O som breve da interface é sintetizado localmente por Web Audio, sem copiar arquivos de jogos. Está sempre ligado nas interações (conforme as permissões de áudio do navegador). Os carrosséis são manuais e respeitam navegação por teclado e redução de movimentos.
+
+## Wiki
+
+Acessível em `/wiki/`. Edite os arquivos Markdown em `wiki/` e a navegação em `_data/wiki.yml`. As fotos pertencem à galeria de geração de mundo e ficam em `assets/wiki/`. A migração do Notion é estática: alterações futuras podem ser feitas diretamente neste repositório.

@@ -1,13 +1,7 @@
-/* Interações compartilhadas. Sem dependências e sem áudio externo. */
 (() => {
   'use strict';
-  const toggle = document.querySelector('.sound-toggle');
-  const key = 'capy-island:sound';
-  let sound = true;
-  try { sound = localStorage.getItem(key) !== 'off'; } catch {}
   let context;
   function clickSound() {
-    if (!sound) return;
     const AudioContext = window.AudioContext || window.webkitAudioContext;
     if (!AudioContext) return;
     try {
@@ -24,34 +18,19 @@
       tone.connect(volume).connect(context.destination);
       tone.start(t);
       tone.stop(t + 0.08);
-    } catch { /* O site continua funcionando sem áudio. */ }
+    } catch {  }
   }
-  if (toggle) {
-    const update = () => {
-      toggle.textContent = sound ? 'Som: ligado' : 'Som: desligado';
-      toggle.setAttribute('aria-pressed', String(sound));
-    };
-    update();
-    toggle.hidden = false;
-    toggle.addEventListener('click', () => {
-      sound = !sound;
-      try { localStorage.setItem(key, sound ? 'on' : 'off'); } catch {}
-      update();
-      if (sound) clickSound();
-    });
-  }
-  // Toca no início do toque, antes de uma eventual navegação.
-  const interactive = (event) => event.target.closest('a[href], button:not(:disabled)');
+
+  const interactive = (event) => event.target.closest('a[href], button:not(:disabled), summary');
   document.addEventListener('pointerdown', event => {
     const control = interactive(event);
-    if (event.isPrimary && event.button === 0 && control && control !== toggle) clickSound();
+    if (event.isPrimary && event.button === 0 && control) clickSound();
   }, { passive: true });
   document.addEventListener('click', event => {
     const control = interactive(event);
-    if (event.detail === 0 && control && control !== toggle) clickSound();
+    if (event.detail === 0 && control) clickSound();
   });
 
-  // Um único controlador funciona para a galeria inicial e CAPY Oscar.
   document.querySelectorAll('[data-carousel]').forEach(group => {
     const slides = [...group.querySelectorAll('.slide')];
     const previous = group.querySelector('[data-prev]');
@@ -75,4 +54,20 @@
       show(current + (event.key === 'ArrowRight' ? 1 : -1));
     });
   });
+
+  const search = document.getElementById('wiki-search');
+  if (search) {
+    const normalize = str => str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+    search.addEventListener('input', () => {
+      const query = normalize(search.value);
+      document.querySelectorAll('[data-wiki-item]').forEach(item => {
+        item.hidden = !normalize(item.textContent).includes(query);
+      });
+      document.querySelectorAll('[data-wiki-group]').forEach(group => {
+        group.hidden = !group.querySelector('[data-wiki-item]:not([hidden])');
+      });
+      const empty = document.querySelector('[data-wiki-empty]');
+      if (empty) empty.hidden = !!document.querySelector('.wiki-navigation [data-wiki-item]:not([hidden])');
+    });
+  }
 })();

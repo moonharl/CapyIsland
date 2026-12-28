@@ -4,7 +4,6 @@
     {% for item in site.data.site.navigation %}
       <a href="{{ item.url | relative_url }}">{{ item.label }}</a>
     {% endfor %}
-    <a href="{{ site.data.site.wiki | escape }}">Wiki</a>
     {% for social in site.data.site.social %}
       <a href="{{ social.url | escape }}"><img src="{{ '/main/img/' | append: social.icon | relative_url }}" width="24" height="24" alt="">{{ social.label }}</a>
     {% endfor %}

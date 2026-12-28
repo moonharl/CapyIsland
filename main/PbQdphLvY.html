@@ -1,132 +1,34 @@
 ---
+layout: special
+title: Doce lar
+special: true
+variant: underwater
+back: true
+footer: true
 ---
-<!DOCTYPE html>
-<html lang="pt-BR">
-
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="https://moonharl.github.io/CapyIsland/ER-32px.png" sizes="32x32" />
-    <link rel="icon" type="image/png" href="https://moonharl.github.io/CapyIsland/ER-16px.png" sizes="16x16" />
-    <title>Doce lar</title>
-
-    <link rel="stylesheet" href="css/minenautica.css">
-    <link rel="stylesheet" href="css/v.css">
-    <script src="https://moonharl.github.io/CapyIsland/script.js"></script>
-    <script defer src="js/flash.js"></script>
-</head>
-
-<body>
-    <div class="container">
-        <div class="bannerTop"></div>
-            
-        <div class="menu">
-            <nav>
-                <ul>
-                    <li><a href="./inicio.html">Início</a></li>
-                </ul>
-            </nav>
-        </div>
-        <div class="clear"></div>
-
-        <div class="minenauticaBackground">      
-            <div class="spacementBar"></div>
-            <p class="homeTitle">BEM-VINDO ÀS PROFUNDEZAS</p>
-            <p class="homeText">Você pode chamar de casa, se assim preferir.</p>
-            <p class="homeText">Fique à vontade.</p>
-            <div class="spacementBar"></div>
-            <div class="minenauticaButton" onclick="window.location.href='https://moonharl.github.io/CapyIsland/main/profundezas.html';" style="cursor: pointer;">
-                <a>ENTRAR</a>
-            </div>
-        </div>
-        <div class="clear"></div>
-        <div class="bannerTop"></div>
-        <div class="bannerTop"></div>
-        <div class="glitch-wrapper">
-            <div class="glitch" data-text="W62Y Y8260W">AGUAS SAGRADAS</div>
-        </div>
-        <div class="spacementBar"></div>
-        <div class="spacementBar"></div>
-        
-        <div class="whiteBoxImg4">
-            <p class="whiteButton">P1</p>
-        </div>
-        <div class="spacementBar"></div>
-
-        <div class="whiteBoxImg2">
-            <p class="whiteButton">P2</p>
-            </div>
-        </div> 
-        <div class="spacementBar"></div>
-
-        <div class="whiteBoxImg3">
-            <p class="whiteButton">P3</p>
-            </div>
-        </div>
-
-        <div class="spacementBar"></div>
-        <div class="spacementBar"></div>
-        <div class="spacementBar"></div>
-        <div class="spacementBar"></div>
-        <div class="spacementBar"></div>
-
-        <div class="breakDown"></div>
-        <div class="comments">
-            <div class="co">
-            <img src="https://i.imgur.com/Wcwwk1N.png">
-            <div class="botext">
-                <p class="botitle">CARTAS</p>
-                <br>
-                <br>
-                <a href="./PbQdphLvY.html">???</a>
-                <br>
-                <br>
-                <br>
-                <a href="./PbQdphLvY.html">???</a>
-                <br>
-                <br>
-                <br>
-                <a href="./PbQdphLvY.html">???</a>
-                <br>
-                <br>
-                <br>
-                <a href="https://drive.google.com/file/d/1L_9FMWpH_DwjUITCoId7F3H2TuwnkZCS/view?usp=drive_link">A ilha</a>
-                <br>
-                <br>
-                <br>
-                <a href="https://drive.google.com/file/d/1LS0m8WrO_fJ-c4yp6VMAvkmt5RAXc5Gl/view?usp=drive_link">O olho</a>
-                <br>
-                <br>
-                <br>
-                <a href="https://drive.google.com/file/d/1LOYkabHAXKHZJIyb4aNzpkoYYjcTPHN-/view?usp=drive_link">Antídoto</a>
-            </div>
-            </div>
-        </div>
-        <div class="clear"></div>
-        <div class="breakUp"></div>
-        <div class="spacementBar"></div>
-        </div>
-
-        <div class="wrapper">
-           <span></span>
-           <span></span>
-           <span></span>
-           <span></span>
-           <span></span>
-           <span></span>
-           <span></span>
-           <span></span>
-           <span></span>
-           <span></span>
-        </div>
-
-        <div class="kelpHead"></div>
-        <div class="kelpBody"></div>
-        {% include footer.html minimal=true %}
-    </div>
-    <div class="flashlightt"></div>
-</body>
-
-</html>
-
+<section class="special-hero underwater-hero">
+  <div class="special-copy">
+    <h1>BEM-VINDO ÀS PROFUNDEZAS</h1>
+    <p>Você pode chamar de casa, se assim preferir.</p>
+    <p>Fique à vontade.</p>
+    <a class="special-button" href="{{ '/main/profundezas.html' | relative_url }}">ENTRAR</a>
+  </div>
+</section>
+<div class="glitch-wrapper"><p class="glitch" data-text="W62Y Y8260W">AGUAS SAGRADAS</p></div>
+{% include special-cards.html %}
+<div class="breakDown" aria-hidden="true"></div>
+<section class="special-panel">
+  <img src="https://i.imgur.com/Wcwwk1N.png" width="64" alt="">
+  <h2>CARTAS</h2>
+  <ul class="special-links">
+    <li><a href="{{ '/main/PbQdphLvY.html' | relative_url }}">???</a></li>
+    <li><a href="{{ '/main/PbQdphLvY.html' | relative_url }}">???</a></li>
+    <li><a href="{{ '/main/PbQdphLvY.html' | relative_url }}">???</a></li>
+    <li><a href="https://drive.google.com/file/d/1L_9FMWpH_DwjUITCoId7F3H2TuwnkZCS/view?usp=drive_link">A ilha</a></li>
+    <li><a href="https://drive.google.com/file/d/1LS0m8WrO_fJ-c4yp6VMAvkmt5RAXc5Gl/view?usp=drive_link">O olho</a></li>
+    <li><a href="https://drive.google.com/file/d/1LOYkabHAXKHZJIyb4aNzpkoYYjcTPHN-/view?usp=drive_link">Antídoto</a></li>
+  </ul>
+</section>
+<div class="breakUp" aria-hidden="true"></div>
+<div class="bubbles" aria-hidden="true">{% for i in (1..10) %}<span style="--bubble:{{ i }}"></span>{% endfor %}</div>
+<div class="kelp-head" aria-hidden="true"></div><div class="kelp-body" aria-hidden="true"></div>

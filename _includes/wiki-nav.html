@@ -1,0 +1,18 @@
+<aside class="wiki-sidebar">
+  <a class="wiki-home" href="{{ '/wiki/' | relative_url }}">CAPY ISLAND WIKI</a>
+  <label for="wiki-search">Buscar tópicos</label>
+  <input id="wiki-search" type="search" placeholder="Ex.: SmartCapy" autocomplete="off">
+  <nav aria-label="Tópicos da wiki" class="wiki-navigation">
+    {% for group in site.data.wiki %}
+    <section data-wiki-group>
+      <h2>{{ group.title | escape }}</h2>
+      <ul>
+        {% for item in group.items %}
+        <li data-wiki-item><a href="{{ item.path | relative_url }}"{% if page.url == item.path %} aria-current="page"{% endif %}><span aria-hidden="true">{{ item.icon }}</span> {{ item.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </nav>
+  <p data-wiki-empty hidden>Nenhum tópico encontrado.</p>
+</aside>

@@ -1,0 +1,106 @@
+[
+  {
+    "title": "Primeiros passos",
+    "items": [
+      {
+        "title": "SmartCapy",
+        "path": "/wiki/smartcapy.html",
+        "icon": "🥥",
+        "status": ""
+      },
+      {
+        "title": "Proteção do lobby",
+        "path": "/wiki/protecao-do-lobby.html",
+        "icon": "🛟",
+        "status": ""
+      }
+    ]
+  },
+  {
+    "title": "Recursos da ilha",
+    "items": [
+      {
+        "title": "Pinturas",
+        "path": "/wiki/pinturas.html",
+        "icon": "🖼️",
+        "status": ""
+      },
+      {
+        "title": "Trolha",
+        "path": "/wiki/trolha.html",
+        "icon": "🧰",
+        "status": ""
+      },
+      {
+        "title": "Segunda chance",
+        "path": "/wiki/segunda-chance.html",
+        "icon": "🪦",
+        "status": ""
+      },
+      {
+        "title": "Coletáveis",
+        "path": "/wiki/coletaveis.html",
+        "icon": "🪙",
+        "status": "Em revisão"
+      },
+      {
+        "title": "Pacotes",
+        "path": "/wiki/pacotes.html",
+        "icon": "📦",
+        "status": "Em revisão"
+      }
+    ]
+  },
+  {
+    "title": "Mundo à fora",
+    "items": [
+      {
+        "title": "Geração de mundo",
+        "path": "/wiki/geracao-de-mundo.html",
+        "icon": "🗺️",
+        "status": ""
+      }
+    ]
+  },
+  {
+    "title": "Recursos extras",
+    "items": [
+      {
+        "title": "Interface",
+        "path": "/wiki/interface.html",
+        "icon": "🧭",
+        "status": "Em revisão"
+      },
+      {
+        "title": "Lenhador",
+        "path": "/wiki/lenhador.html",
+        "icon": "🪓",
+        "status": ""
+      },
+      {
+        "title": "Minerador",
+        "path": "/wiki/minerador.html",
+        "icon": "⛏️",
+        "status": ""
+      },
+      {
+        "title": "Podador",
+        "path": "/wiki/podador.html",
+        "icon": "🍂",
+        "status": ""
+      },
+      {
+        "title": "Escavador",
+        "path": "/wiki/escavador.html",
+        "icon": "🕳️",
+        "status": ""
+      },
+      {
+        "title": "Nametags",
+        "path": "/wiki/nametags.html",
+        "icon": "🏷️",
+        "status": "Em revisão"
+      }
+    ]
+  }
+]

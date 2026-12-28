@@ -8,7 +8,5 @@
     {% for item in site.data.site.navigation %}
       <a href="{{ item.url | relative_url }}"{% if page.section == item.section or layout.section == item.section %} aria-current="page"{% endif %}>{{ item.label }}</a>
     {% endfor %}
-    <a href="{{ site.data.site.wiki | escape }}">Wiki</a>
   </nav>
-  <button class="sound-toggle" type="button" aria-pressed="true" hidden>Som: ligado</button>
 </header>
