@@ -1,0 +1,7 @@
+title: Capy Island
+lang: pt-BR
+url: https://moonharl.github.io
+baseurl: /CapyIsland
+exclude:
+  - README.md
+  - tests

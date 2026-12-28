@@ -1,0 +1,26 @@
+---
+layout: default
+theme: journal
+section: jornal
+---
+<article class="newspaper">
+  <header class="newsTitle">
+    <img src="{{ '/main/img/book_news.png' | relative_url }}" width="50" height="50" alt="">
+    <h1>JORNAL MENSAL CAPY</h1>
+  </header>
+  <div class="newsBar">{{ page.issue_title | escape }}</div>
+  <div class="newsDescription prose">
+    {{ content }}
+  </div>
+</article>
+{% assign editions = site.pages | where: 'layout', 'journal' | sort: 'edition' | reverse %}
+<nav class="edition-nav" aria-label="Edições do jornal">
+  <h2>Outras edições</h2>
+  <ul>
+    {% for edition in editions %}
+      {% unless edition.edition_alias %}
+      <li><a href="{{ edition.url | relative_url }}"{% if edition.edition == page.edition %} aria-current="page"{% endif %}>{{ edition.edition }}</a></li>
+    {% endunless %}
+    {% endfor %}
+  </ul>
+</nav>

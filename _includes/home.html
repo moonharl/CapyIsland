@@ -1,0 +1,60 @@
+<section class="home-hero">
+  <div class="hero-copy">
+    <h1>BEM-VINDO À CAPY ISLAND</h1>
+    <p>O seu no<a class="secret-link" href="{{ '/main/PbQdphLvY.html' | relative_url }}">v</a>o e melhorado paraíso tropical!</p>
+    <p>Junte-se agora mesmo!</p>
+    <a class="pixel-button" href="{{ '/main/sobre.html' | relative_url }}">SOBRE</a>
+  </div>
+</section>
+<section class="home-news">
+  <h2>ÚLTIMAS NOVIDADES</h2>
+  <div class="feature-cards">
+    <a class="feature-card" href="{{ '/main/timer.html' | relative_url }}">
+      <img src="https://i.imgur.com/yeKPHHI.png" alt="" loading="lazy">
+      <span>ALOHA, CAPY ISLAND!</span>
+    </a>
+    {% assign updates = site.pages | where: 'layout', 'article' | sort: 'published_on' | reverse %}
+    {% assign latest = updates | first %}
+    {% if latest %}
+    <a class="feature-card" href="{{ latest.url | relative_url }}">
+      <img src="{{ latest.image | escape }}" alt="" loading="lazy">
+      <span>{% if latest.home_label %}{{ latest.home_label | escape }}{% else %}{{ latest.title | escape }}{% endif %}</span>
+    </a>
+    {% endif %}
+    <a class="feature-card" href="https://open.spotify.com/playlist/3k24etPcpndvzJCNpxkXVa?si=jo65pKjEQkaW4ftMMQlW3g">
+      <img src="https://i.imgur.com/bb0gYGp.png" alt="" loading="lazy">
+      <span>OUÇA A ILHA</span>
+    </a>
+  </div>
+  <a class="pixel-button" href="{{ '/main/novidades.html' | relative_url }}">TODAS AS NOVIDADES</a>
+</section>
+<div class="breakDown" aria-hidden="true"></div>
+<section class="gallery" aria-label="Conheça a ilha">
+  <div class="carousel-group" data-carousel>
+    <button type="button" class="arrow" data-prev aria-label="Imagem anterior">‹</button>
+    <div class="carousel-track">
+      <figure class="slide active">
+        <img src="https://i.imgur.com/u7Eg6Eh.jpeg" alt="Paisagem da ilha" loading="lazy">
+        <figcaption>Você conhece a ilha?</figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="https://i.imgur.com/jBzKDCS.jpeg" alt="Biomas do mundo" loading="lazy">
+        <figcaption>Biomas atualizados!</figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="https://i.imgur.com/wkWOJvF.jpeg" alt="Ateliê da ilha" loading="lazy">
+        <figcaption>Crie quadros de arte no ateliê!</figcaption>
+      </figure>
+      <figure class="slide">
+        <a href="{{ '/main/capyoscar.html' | relative_url }}"><img src="https://i.imgur.com/oZDLBJJ.png" alt="CAPY Oscar" loading="lazy"></a>
+        <figcaption>Confira a noite mais aguardada do ano</figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="https://i.imgur.com/yHodaZJ.jpeg" alt="Loja de móveis" loading="lazy">
+        <figcaption>Reajuste diário de preços para os móveis!</figcaption>
+      </figure>
+    </div>
+    <button type="button" class="arrow" data-next aria-label="Próxima imagem">›</button>
+  </div>
+</section>
+<div class="breakUp" aria-hidden="true"></div>
