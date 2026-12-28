@@ -4,7 +4,7 @@ title: "Minerador"
 section: "wiki"
 theme: "paper"
 category: "Recursos extras"
-icon: "⛏️"
+icon: "&#xF164;"
 status: ""
 ---
 ### <span class="wiki-tone wiki-brown">Funcionalidade</span>
