@@ -190,3 +190,13 @@ img { display: block; max-width: 100%; height: auto; }
 .wiki-navigation a > span[aria-hidden="true"], .wiki-grid li a > span[aria-hidden="true"], .wiki-article h1 > span[aria-hidden="true"] { display: inline-flex; align-items: center; justify-content: center; width: 1.75em; height: 1.75em; flex-shrink: 0; line-height: 1; }
 .wiki-navigation a .capy-glyph, .wiki-grid li a .capy-glyph, .wiki-article h1 .capy-glyph { width: 2em; height: 2em; vertical-align: middle; }
 .wiki-article h1 { display: flex; align-items: center; gap: .4em; }
+
+/* Wiki: spacing and alignment for reference tables. */
+.wiki-article table { width: 100%; border-collapse: collapse; margin: .85rem 0; }
+.wiki-article th, .wiki-article td { padding: .5rem .7rem; vertical-align: middle; text-align: left; border-bottom: 1px solid #dad9d2; overflow-wrap: anywhere; }
+.wiki-article th { background: #efede4; }
+.wiki-article :is(th, td)[align="center"] { text-align: center; }
+.wiki-article :is(th, td)[align="right"] { text-align: right; }
+.wiki-details table { margin-top: .75rem; }
+.wiki-article td[align="center"], .wiki-article td[style*="text-align: center"] { white-space: nowrap; }
+@media (max-width: 600px) { .wiki-article th, .wiki-article td { padding: .4rem .45rem; } }

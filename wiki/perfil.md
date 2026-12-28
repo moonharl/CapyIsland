@@ -9,7 +9,7 @@ status: ""
 ---
 ### <span class="wiki-tone wiki-brown">Funcionalidade</span>
 
-Acesse o Perfil pelo SmartCapy para consultar suas estatísticas, amizades, moedas e coleção. Também é possível visitar o perfil de outros moradores.
+Acesse o Perfil pelo SmartCapy para consultar suas estatísticas, amizades, moedas capy e coleção. Também é possível visitar o perfil de outros moradores.
 
 ### <span class="wiki-tone wiki-brown">Personalização</span>
 

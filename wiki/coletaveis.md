@@ -15,7 +15,7 @@ Doe suas descobertas ao curador e acompanhe a coleção com o diário do museu.
 - **Vida marinha:** peixes, lulas, arraias e outros espécimes.
 - **Entomologia:** insetos e pequenos invertebrados.
 
-Cada nova doação rende 5 CapyCoins. Ao alcançar 25%, 50% e 75% de uma coleção, receba respectivamente 15, 30 e 50 moedas. Coleções completas desbloqueiam cosméticos.
+Cada nova doação rende 5 moedas capy. Ao alcançar 25%, 50% e 75% de uma coleção, receba respectivamente 15, 30 e 50 moedas capy. Coleções completas desbloqueiam cosméticos.
 
 ### <span class="wiki-tone wiki-brown">Fotografias</span>
 

@@ -11,6 +11,12 @@ status: ""
 
 Personalize seu personagem com acessórios, mochilas, trails, élitros e escudos! Encontre cosméticos nas vitrines, eventos, coleções, recompensas de amizade e sorteios.
 
+### <span class="wiki-tone wiki-brown">Baú de cosméticos</span>
+
+Use uma chave no baú de cosméticos para receber um prêmio aleatório. A chave é consumida na abertura e sua raridade define as recompensas disponíveis: comum, incomum, rara, épica, lendária ou exclusiva.
+
+É possível obter chaves épicas nos [relicários dos bosses]({{ '/wiki/bosses.html' | relative_url }}).
+
 ### <span class="wiki-tone wiki-brown">Como equipar</span>
 
 - **Acessórios:** equipe a peça no slot indicado.

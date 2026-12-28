@@ -12,7 +12,7 @@ status: ""
 Bosses alternam ataques, fases e períodos de vulnerabilidade. Aproveite quando estiverem destacados por um contorno para causar mais dano!
 
 | Boss | Vida (pontos) | O que esperar |
-|---|---:|---|
+|---|:---:|---|
 | Rainha Aranha | 900 | Teias, investidas, filhotes e mudanças de posição |
 | Rei Cogumelo | 1.000 | Esporos, golpes, minas e criaturas auxiliares |
 | Inferno Flamejante | 1.100 | Rajadas de fogo, repulsão e períodos de defesa |
@@ -26,7 +26,7 @@ Bosses alternam ataques, fases e períodos de vulnerabilidade. Aproveite quando 
 Empilhe areia das almas verticalmente sobre outro bloco e coloque a cabeça por último.
 
 | Cabeça | Areia das almas | Boss |
-|---|---:|---|
+|---|:---:|---|
 | Blaze | 2 | Inferno Flamejante |
 | Enderman | 3 | Coração Vingativo |
 | Aranha | 1 | Rainha Aranha |

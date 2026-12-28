@@ -30,6 +30,14 @@ A amizade vai de 0 a 150 pontos. Conversar rende 1 ponto a cada 5 minutos; prese
 
 Aceite pedidos nos diálogos e entregue os itens solicitados para receber sua recompensa. A barra de localização indica o residente quando houver um destino de entrega.
 
+### <span class="wiki-tone wiki-brown">Missões do Capy</span>
+
+Interaja com o mural de missões ao lado do Capy para recolher uma missão. Quanto maior sua amizade com ele, mais raras podem ser as missões. Conclua o objetivo e resgate a recompensa na bancada ao lado do mural.
+
+<aside class="wiki-callout warning" markdown="1">
+<b>Em desenvolvimento:</b> A distribuição das missões e suas recompensas ainda não está disponível.
+</aside>
+
 <aside class="wiki-callout tip" markdown="1">
 <b>QoL:</b> Acompanhe as amizades no [Perfil]({{ '/wiki/perfil.html' | relative_url }}) e as cartas no [C-Mail]({{ '/wiki/c-mail.html' | relative_url }}). Pietro também oferece o [Oráculo]({{ '/wiki/oraculo-do-pietro.html' | relative_url }}).
 </aside>

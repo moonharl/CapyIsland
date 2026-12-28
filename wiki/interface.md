@@ -15,6 +15,10 @@ A HUD exibe coordenadas, horário, direção e barras próprias de bosses e mini
 
 O SmartCapy, as lojas e o perfil possuem menus em grade e filtros para encontrar itens rapidamente. O chat conta com emojis próprios e mensagens flutuantes.
 
+### <span class="wiki-tone wiki-brown">Filtros de tela</span>
+
+Abra o menu de atalhos da HUD e selecione o ícone de filtros. Escolha a tonalidade na grade para mudar a aparência da tela, como sépia, lavanda, oceano, floresta ou dourado. Selecione **Normal** para remover o efeito.
+
 <aside class="wiki-callout tip" markdown="1">
 <b>QoL:</b> Utilize as configurações do SmartCapy para personalizar os efeitos visuais e ocultar armaduras.
 </aside>

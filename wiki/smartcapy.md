@@ -21,7 +21,7 @@ Receba seu SmartCapy ao visitar o hotel pela primeira vez. Use-o para abrir o me
 
 ### <span class="wiki-tone wiki-brown">Configurações</span>
 
-Ative ou desative o recebimento de moedas, o seguro de vida, chat flutuante, sons ambientes, efeitos visuais e a visibilidade de armaduras e cosméticos. Leia as opções de reset antes de confirmá-las!
+Ative ou desative o recebimento de moedas capy, o seguro de vida, chat flutuante, sons ambientes, efeitos visuais e a visibilidade de armaduras e cosméticos. Leia as opções de reset antes de confirmá-las!
 
 ### <span class="wiki-tone wiki-brown">Party</span>
 
