@@ -33,17 +33,19 @@ public = [ROOT / 'index.html', ROOT / '404.html', ROOT / 'main/inicio.html',
           ROOT / 'main/sobre.html', ROOT / 'main/novidades.html', ROOT / 'main/capyoscar.html']
 public += sorted((ROOT / 'articles').glob('*.html'))
 public += sorted((ROOT / 'main').glob('jornal*.html'))
-public += sorted(page for page in (ROOT / 'wiki').glob('*.html') if page.name != 'arcade.html')
-redirect = (ROOT / 'wiki/arcade.html').read_text(encoding='utf-8')
-assert 'http-equiv="refresh"' in redirect and BASE + '/wiki/minigames.html' in redirect
-assert (ROOT / 'wiki/minigames.html').exists()
+public += sorted((ROOT / 'wiki').glob('*.html'))
 assert len(public) >= 48, f"Páginas ausentes: {len(public)}"
 for page in public:
     source = page.read_text(encoding='utf-8')
     assert '{{' not in source and '{%' not in source, f"Liquid não renderizado: {page}"
     parser = Inspect()
     parser.feed(source)
-    assert (parser.header, parser.main, parser.footer) == (1, 1, 1), page
+    redirects = {'arcade.html': 'minigames.html', 'moradores.html': 'residentes.html'}
+    if page.parent == ROOT / 'wiki' and page.name in redirects:
+        target = BASE + '/wiki/' + redirects[page.name]
+        assert 'http-equiv="refresh"' in source and 'noindex' in source and target in parser.refs, page
+    else:
+        assert (parser.header, parser.main, parser.footer) == (1, 1, 1), page
     assert "sound-toggle" not in source, page
     for ref in parser.refs:
         url = urlsplit(ref)
