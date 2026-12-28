@@ -74,3 +74,9 @@ for page in special:
         assert target.exists(), f"Link local quebrado: {page}: {ref}"
 assert len(list((ROOT / 'assets/wiki').glob('*.webp'))) == 11
 print(f'OK: {len(public)} páginas públicas e {len(special)} páginas especiais.')
+
+
+assert (ROOT / 'assets/glyphs/glyph_F1.webp').exists()
+assert (ROOT / 'glyphs/index.html').exists()
+assert 'opacity: .4' in (ROOT / 'assets/css/site.css').read_text()
+assert '.site-header { background: #080808; color: #fff;' in (ROOT / 'assets/css/site.css').read_text()

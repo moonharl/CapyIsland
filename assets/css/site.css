@@ -35,7 +35,7 @@ img { display: block; max-width: 100%; height: auto; }
 :focus-visible { outline: 3px solid #e3c02e; outline-offset: 4px; }
 .skip-link { position: absolute; left: 1rem; top: .5rem; background: white; color: black; padding: .6rem; z-index: 20; transform: translateY(-200%); }
 .skip-link:focus { transform: none; }
-.site-header { background: #080808; min-height: 65px; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.6rem; padding: .75rem var(--space); border-bottom: 3px solid #373630; }
+.site-header { background: #080808; color: #fff; min-height: 65px; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.6rem; padding: .75rem var(--space); border-bottom: 3px solid #373630; }
 .brand { display: flex; align-items: center; flex-shrink: 0; gap: .6rem; text-decoration: none; font-weight: bold; white-space: nowrap; }
 .brand img { image-rendering: pixelated; }
 .site-nav { display: flex; flex-wrap: wrap; gap: .15rem 1.1rem; align-items: center; }
@@ -101,7 +101,7 @@ img { display: block; max-width: 100%; height: auto; }
 .newsTitle h1 { font-family: Minecrafter, Monocraft, monospace; color: #656462; }
 .newsBar { background: #6c6b69; color: white; text-align: right; padding: .75rem var(--space); }
 .newsDescription { padding: var(--space); }
-.newsDescription img { width: min(100%, 320px); height: auto; }
+.newsDescription img { width: min(100%, 320px); height: auto; opacity: .4; }
 .newsDescription hr, .newsBreakbar { border: 0; height: 6px; background: #babab8; margin: 2rem 0; }
 .newsSubtitle { text-align: center; color: #42413f; }
 .edition-nav { width: min(calc(100% - 2 * var(--space)), var(--content-width)); margin: 0 auto 3rem; text-align: center; }
@@ -178,3 +178,11 @@ img { display: block; max-width: 100%; height: auto; }
   .wiki-navigation { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .4rem; }
   .wiki-grid { grid-template-columns: 1fr; gap: .6rem; }
 }
+
+
+.capy-glyph { display: inline-block; width: 1em; height: 1em; vertical-align: -.12em; background-image: var(--glyph-atlas); background-size: 1600% 1600%; background-repeat: no-repeat; background-position: var(--glyph-x) var(--glyph-y); image-rendering: pixelated; flex-shrink: 0; }
+.glyph-catalog { display: grid; grid-template-columns: repeat(auto-fill,minmax(72px,1fr)); gap: .5rem; margin: 1rem 0; }
+.glyph-tile { border: 1px solid #d6d5cb; background: #edece7; color: var(--ink); min-height: 78px; padding: .5rem .25rem; display: flex; flex-direction: column; gap: .4rem; align-items: center; justify-content: center; font-size: .7rem; }
+.glyph-tile:hover { border-color: #b59e33; background: #f9f4dc; }
+.glyph-tile .capy-glyph { font-size: 32px; }
+.glyph-example { display: flex; justify-content: center; align-items: center; gap: .5rem; margin: 1rem 0; }
