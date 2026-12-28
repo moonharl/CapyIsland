@@ -1,8 +1,6 @@
-"""Check generated public HTML, links and shared navigation using stdlib."""
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
-import posixpath
 import sys
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
@@ -35,13 +33,15 @@ public = [ROOT / 'index.html', ROOT / '404.html', ROOT / 'main/inicio.html',
           ROOT / 'main/sobre.html', ROOT / 'main/novidades.html', ROOT / 'main/capyoscar.html']
 public += sorted((ROOT / 'articles').glob('*.html'))
 public += sorted((ROOT / 'main').glob('jornal*.html'))
-assert len(public) >= 31, f"Páginas ausentes: {len(public)}"
+public += sorted((ROOT / 'wiki').glob('*.html'))
+assert len(public) >= 48, f"Páginas ausentes: {len(public)}"
 for page in public:
     source = page.read_text(encoding='utf-8')
     assert '{{' not in source and '{%' not in source, f"Liquid não renderizado: {page}"
     parser = Inspect()
     parser.feed(source)
     assert (parser.header, parser.main, parser.footer) == (1, 1, 1), page
+    assert "sound-toggle" not in source, page
     for ref in parser.refs:
         url = urlsplit(ref)
         if url.netloc or url.scheme or not url.path:
@@ -56,4 +56,21 @@ for page in public:
         if target.is_dir():
             target /= 'index.html'
         assert target.exists(), f"Link local quebrado: {page}: {ref}"
-print(f'OK: {len(public)} páginas públicas com layout compartilhado e links locais válidos.')
+special = [ROOT / 'main' / name for name in ('C-637.html', 'PbQdphLvY.html', 'projeto.html', 'timer.html', 'profundezas.html')]
+special += [ROOT / 'internal/index.html', *sorted((ROOT / 'internal/src').glob('*.html'))]
+for page in special:
+    source = page.read_text(encoding='utf-8')
+    assert '{{' not in source and '{%' not in source, page
+    assert 'assets/css/special.css' in source and 'assets/js/site.js' in source, page
+    assert 'sound-toggle' not in source, page
+    parser = Inspect()
+    parser.feed(source)
+    for ref in parser.refs:
+        url = urlsplit(ref)
+        if url.netloc or url.scheme or not url.path: continue
+        path = unquote(url.path)
+        target = ROOT / path[len(BASE) + 1:] if path.startswith(BASE + '/') else page.parent / path
+        if target.is_dir(): target /= 'index.html'
+        assert target.exists(), f"Link local quebrado: {page}: {ref}"
+assert len(list((ROOT / 'assets/wiki').glob('*.webp'))) == 11
+print(f'OK: {len(public)} páginas públicas e {len(special)} páginas especiais.')

@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<div class="wiki-shell">
+  {% include wiki-nav.html %}
+  <article class="wiki-article prose">
+    <p class="wiki-breadcrumb"><a href="{{ '/wiki/' | relative_url }}">Wiki</a> / {{ page.category | escape }}</p>
+    <h1><span aria-hidden="true">{{ page.icon }}</span> {{ page.title | escape }}</h1>
+    {% if page.status != "" %}<p class="wiki-status">{{ page.status | escape }}</p>{% endif %}
+    {{ content }}
+  </article>
+</div>

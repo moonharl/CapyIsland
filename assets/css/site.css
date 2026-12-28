@@ -1,4 +1,3 @@
-/* Base compartilhada — paleta e tipografia da Capy Island. */
 @font-face {
   font-family: Monocraft;
   src: url('../../main/font/Monocraft.ttf') format('truetype');
@@ -43,14 +42,11 @@ img { display: block; max-width: 100%; height: auto; }
 .site-nav a, .footer-links a { text-decoration: none; transition: color .16s ease; }
 .site-nav a { padding: .45rem 0; }
 .site-nav a:hover, .footer-links a:hover, .site-nav [aria-current="page"] { color: var(--gold); }
-.sound-toggle { margin-left: auto; color: #fff; background: #272622; border: 2px solid #77746a; padding: .4rem .65rem; font-size: .8rem; }
-.sound-toggle:hover { color: var(--gold); }
 .site-footer { background: #080808; color: #e6e6e6; padding: 1.5rem var(--space); text-align: center; font-size: .78rem; }
 .footer-links { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: .75rem 1.5rem; margin-bottom: 1rem; }
 .footer-links a { display: inline-flex; align-items: center; gap: .4rem; }
 .footer-links img { width: 24px; image-rendering: pixelated; }
 
-/* Botões e cartões com profundidade pixelada, usando a paleta original. */
 .pixel-button { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: .65rem 1.25rem; background: #d4c73e; border: 3px solid #e8dd6e; color: #272006; font-weight: bold; text-decoration: none; box-shadow: 0 5px var(--gold-shadow), 0 0 0 2px #482a0b, 0 5px 0 2px #482a0b; transition: transform .12s, background .12s, box-shadow .12s; }
 .pixel-button:hover { background: var(--gold-light); transform: translateY(-2px); }
 .pixel-button:active { transform: translateY(4px); box-shadow: 0 1px var(--gold-shadow), 0 0 0 2px #482a0b; }
@@ -84,7 +80,6 @@ img { display: block; max-width: 100%; height: auto; }
 .arrow:hover { background: #49483b; color: var(--gold); }
 .arrow:active { transform: translateY(2px); }
 
-/* Notícias, jornal e páginas de conteúdo. */
 .theme-paper { background: var(--paper); color: var(--ink); }
 .update-hero { width: 100%; max-height: 560px; object-fit: contain; background: #111; }
 .update-heading { padding: 2rem var(--space) 1rem; text-align: center; }
@@ -145,4 +140,41 @@ img { display: block; max-width: 100%; height: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+.wiki-shell { width: min(calc(100% - 2 * var(--space)), 1220px); margin: 2.5rem auto; display: grid; grid-template-columns: minmax(220px, 280px) minmax(0, 1fr); gap: 2rem; align-items: start; }
+.wiki-sidebar { background: #252522; color: white; padding: 1.25rem; border-bottom: 4px solid #111; }
+.wiki-home { display: block; color: var(--gold); font-weight: bold; text-decoration: none; margin-bottom: 1.25rem; }
+.wiki-sidebar label { font-size: .85rem; }
+.wiki-sidebar input { display: block; width: 100%; min-height: 44px; margin: .45rem 0 1.5rem; font: inherit; color: var(--ink); border: 2px solid #8d8d82; background: white; padding: .5rem; }
+.wiki-navigation h2 { font-size: .85rem; color: var(--gold); margin: 1rem 0 .35rem; }
+.wiki-navigation ul, .wiki-grid ul { list-style: none; margin: 0; padding: 0; }
+.wiki-navigation a { display: block; font-size: .85rem; padding: .45rem .35rem; text-decoration: none; }
+.wiki-navigation a:hover, .wiki-navigation a[aria-current="page"] { background: #414039; color: var(--gold); }
+.wiki-article { background: white; border: 1px solid #dad9d2; box-shadow: 0 3px 0 #deddd7; padding: var(--space); min-width: 0; }
+.wiki-article h1 { margin-bottom: 1.25rem; }
+.wiki-article h2 { margin-top: 2rem; color: #6e4b19; }
+.wiki-article h3 { margin-top: 1.25rem; font-size: 1.08rem; }
+.wiki-article p { margin: .8rem 0; }
+.wiki-article ul { margin: .65rem 0 1rem; }
+.wiki-breadcrumb { font-size: .8rem; color: #5e5b57; }
+.wiki-callout { display: block; margin: 1rem 0; padding: .85rem 1rem; border-left: 4px solid #bb961b; background: #faf3d5; color: #332a17; }
+.wiki-callout.warning { background: #fae6df; border-color: #aa402e; color: #592b24; }
+.wiki-callout p { margin: 0; }
+.wiki-details { border: 2px solid #dad9d2; margin: .8rem 0; padding: .8rem; }
+.wiki-details summary { font-weight: bold; cursor: pointer; }
+.wiki-article code { font: inherit; padding: .1rem .26rem; background: #efede4; color: #503d24; }
+.wiki-tone.wiki-gray { color: #666; }
+.wiki-tone.wiki-brown { color: #765226; }
+.wiki-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; }
+.wiki-grid h2 { font-size: 1.12rem; }
+.wiki-grid li a { display: flex; align-items: center; gap: .65rem; text-decoration: none; padding: .65rem; margin: .4rem 0; border: 2px solid #e6e4dc; background: #f8f7f3; }
+.wiki-grid li a:hover { border-color: #c7b346; background: #fdf9e6; }
+.wiki-grid small { display: block; font-size: .75rem; color: #686354; }
+.wiki-status { color: #7c5f19; font-weight: bold; }
+.wiki-details img { max-width: 100%; width: auto; margin: 1rem auto; }
+@media (max-width: 760px) {
+  .wiki-shell { grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
+  .wiki-sidebar { padding: 1rem; }
+  .wiki-navigation { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .4rem; }
+  .wiki-grid { grid-template-columns: 1fr; gap: .6rem; }
 }

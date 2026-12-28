@@ -1,74 +1,21 @@
 ---
+layout: special
+title: "?"
+special: true
+variant: archive-special
+footer: true
 ---
-<!DOCTYPE html>
-<html lang="pt-BR">
-
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="https://moonharl.github.io/CapyIsland/ER-32px.png" sizes="32x32" />
-    <link rel="icon" type="image/png" href="https://moonharl.github.io/CapyIsland/ER-16px.png" sizes="16x16" />
-    <script src="https://moonharl.github.io/CapyIsland/script.js"></script>
-    <title>?</title>
-
-    <link rel="stylesheet" href="css/v.css">
-    <link rel="stylesheet" href="css/minenautica.css">
-    <link rel="stylesheet" href="css/loja.css">
-</head>
-
-<body>
-    <div class="container">
-        <div class="bannerTop"></div>
-        <div class="clear"></div>
-        <div class="glitch-wrapper">
-            <div class="glitch" data-text="3497 1574">CAPY ISLAND</div>
-        </div>
-        <div class="clear"></div>
-        <div class="archive">
-            <h1 class="articleTitle">ARQUIVOS</h1>
-
-            <p class="articleDescription">
-                Toda mídia arquivada aqui é de propriedade exclusiva da Vitória-Régia. Qualquer uso e compartilhamento indevido acarretará em medidas à altura. Digite o código correspondente ao arquivo para acessá-lo.
-            </p> 
-            <div class="co">
-            <div class="botext">
-
-  <input type="text" id="codigo" placeholder="...">
-  <button onclick="abrirAba()">Abrir</button>
-
-  <script>
-    function abrirAba() {
-      const codigo = document.getElementById("codigo").value;
-
-      // lista de códigos e links
-      const abas = {
-        "123": "https://www.google.com",
-        "456": "https://www.youtube.com",
-        "789": "https://www.wikipedia.org"
-      };
-
-      if (abas[codigo]) {
-        window.open(abas[codigo], "_blank");
-      } else {
-        window.location.href = "https://moonharl.github.io/CapyIsland/main/oops.html";
-      }
-    }
-  </script>
-            </div>
-            <img src="https://i.imgur.com/mQDTMI2.gif" alt="">
-        </div>
-
-        <div class="extra">
-
-        </div>
-
-        <div class="clear"></div>
-        <div class="breakUp"></div>
-        {% include footer.html minimal=true %}
+<div class="glitch-wrapper"><p class="glitch" data-text="3497 1574">CAPY ISLAND</p></div>
+<section class="special-panel archive-form">
+  <h1>ARQUIVOS</h1>
+  <p>Toda mídia arquivada aqui é de propriedade exclusiva da Vitória-Régia. Qualquer uso e compartilhamento indevido acarretará em medidas à altura. Digite o código correspondente ao arquivo para acessá-lo.</p>
+  <form data-archive-form>
+    <label for="codigo">Código</label>
+    <div class="archive-input">
+      <input type="text" id="codigo" placeholder="..." autocomplete="off" required>
+      <button type="submit" class="special-button">Abrir</button>
     </div>
-
-</body>
-
-</html>
-
+    <p data-archive-status role="status"></p>
+  </form>
+  <img src="https://i.imgur.com/mQDTMI2.gif" alt="" width="64">
+</section>

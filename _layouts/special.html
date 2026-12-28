@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  {% include head.html %}
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="{{ '/assets/css/special.css' | relative_url }}">
+  <script src="{{ '/assets/js/special.js' | relative_url }}" defer></script>
+</head>
+<body class="theme-special {{ page.variant | escape }}">
+  {% if page.back %}
+  <header class="special-header">
+    <nav aria-label="Navegação"><a href="{{ '/main/inicio.html' | relative_url }}">Início</a></nav>
+  </header>
+  {% endif %}
+  <main class="special-main">
+    {{ content }}
+  </main>
+  {% if page.footer %}{% include footer.html minimal=true %}{% endif %}
+  {% if page.flashlight %}<div class="special-flashlight" aria-hidden="true"></div>{% endif %}
+</body>
+</html>

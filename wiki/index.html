@@ -1,0 +1,25 @@
+---
+layout: default
+title: Capy Island Wiki
+section: wiki
+theme: paper
+---
+<div class="wiki-shell">
+  {% include wiki-nav.html %}
+  <article class="wiki-article prose">
+    <h1>CAPY ISLAND WIKI</h1>
+    <aside class="wiki-callout tip"><b>Dica do Harvey:</b> Consultar a wiki antes de perguntar algo nos ajuda bastante!</aside>
+    <div class="wiki-grid">
+      {% for group in site.data.wiki %}
+      <section data-wiki-group>
+        <h2>{{ group.title | escape }}</h2>
+        <ul>
+          {% for item in group.items %}
+          <li data-wiki-item><a href="{{ item.path | relative_url }}"><span aria-hidden="true">{{ item.icon }}</span><span>{{ item.title | escape }}{% if item.status != "" %}<small>{{ item.status | escape }}</small>{% endif %}</span></a></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endfor %}
+    </div>
+  </article>
+</div>
