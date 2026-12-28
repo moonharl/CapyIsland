@@ -7,59 +7,44 @@ category: "Mundo à fora"
 icon: "🗺️"
 status: ""
 ---
-## Mudanças
+### <span class="wiki-tone wiki-brown">Geração</span>
 
-### <span class="wiki-tone wiki-brown">Vegetação e árvores</span>
+A vegetação, o relevo, as neblinas e cores dos biomas foram modificados. Encontre florestas densas, árvores enormes, cavernas magnéticas, cânions de cascalho e mais de 150 estruturas novas, como ruínas, navios, templos e masmorras.
 
-Quase todas as <span class="wiki-tone wiki-brown-bg"><code>features</code></span> do Minecraft foram trocadas ou ajustadas! Você vai perceber árvores enormes, florestas mais densas, gramas em abundância e cogumelos por - quase - toda parte.
+### <span class="wiki-tone wiki-brown">Biomas da ilha</span>
 
-É parte do processo de imersão que temos para a ilha. 
+<details class="wiki-details" markdown="1">
+<summary><span class="wiki-tone wiki-green-bg"><code>☁️</code></span><b> Aether</b></summary>
 
-<aside class="wiki-callout tip" markdown="1">
-<b>QoL: </b>Monstros tiveram seu spawn superficial reduzido drasticamente, sendo mais comum achá-los em cavernas ou em biomas que não são florestas.
-</aside>
+Arquipélagos flutuantes acima de oceanos profundos, no próprio overworld. As ilhas se dividem em três camadas (aproximadamente Y 175, 215 e 260).
 
-### <span class="wiki-tone wiki-brown">Neblinas e coloração</span>
+- Árvores de Skyroot e cristal (Everwood), mirtilos, flores e nuvens.
+- Holystone, Quicksoil, Icestone, Ambrosium, Zanite e Gravitite.
+- Cidadelas, santuários, observatórios, ruínas arqueológicas e ninhos de Moa.
 
-Todos os biomas sofreram mudanças em suas neblinas dentro e fora d'água, além das cores do céu; árvores; gramas e superfície da água.
+Confira as [criaturas]({{ '/wiki/criaturas.html' | relative_url }}) celestes antes de viajar!
+</details>
 
-<aside class="wiki-callout tip" markdown="1">
-<b>QoL:</b> Pelas manhãs uma neblina densa se formará e pelas noites haverá mais estrelas.
-</aside>
+<details class="wiki-details" markdown="1">
+<summary><span class="wiki-tone wiki-green-bg"><code>🌊</code></span><b> Abyssal</b></summary>
 
-<aside class="wiki-callout warning" markdown="1">
-<b>Atenção!</b> Biomas mais densos, como o Jardim Pálido e Oceanos, possuem neblina densa que não ajusta com a distância de renderização.
-</aside>
+Fossas em oceanos frios profundos, com pilares de tufo e ardósia, fontes hidrotermais, anêmonas, esponjas e bases submarinas abandonadas de cobre. Procure registros de pesquisa, baús e cascalho suspeito nas estruturas.
+</details>
 
-### <span class="wiki-tone wiki-brown">Estruturas novas</span>
+<details class="wiki-details" markdown="1">
+<summary><span class="wiki-tone wiki-green-bg"><code>🍬</code></span><b> Candy (em desenvolvimento)</b></summary>
 
-A ilha conta com mais de 150 novas estruturas, desde casas abandonadas até masmorras! Algumas delas são:
+Cavernas de chocolate, balas e outras guloseimas, com blocos comestíveis previstos.
+</details>
 
-- Conduíte quebrado
-- Casas de praia
-- Ruínas medievais
-- Monumentos de aldeões
-- Pirâmide & esfinge
-- Templos
-- Navios de piratas
-- Armadilhas
-- Acampamento de caverna
-- Biblioteca soterrada
-- Obeliscos
-- Cemitérios
+<details class="wiki-details" markdown="1">
+<summary><span class="wiki-tone wiki-green-bg"><code>🕯️</code></span><b> Hollow (em desenvolvimento)</b></summary>
 
-## Lista de biomas
-
-Além dos biomas do Minecraft, a ilha possui regiões próprias e modificações nos oceanos, florestas, desertos e cavernas.
-
-- [Aether]({{ '/wiki/aether.html' | relative_url }}) — arquipélagos flutuantes acima das nuvens.
-- [Abyssal]({{ '/wiki/abyssal.html' | relative_url }}) — fossas oceânicas, formações rochosas e bases submarinas.
-- [Candy]({{ '/wiki/candy.html' | relative_url }}) — bioma de doces (em desenvolvimento).
-- [Hollow]({{ '/wiki/hollow.html' | relative_url }}) — cavernas sombrias sob o deserto (em desenvolvimento).
-- Florestas salpicadas, cânions de cascalho e cavernas magnéticas também fazem parte da geração personalizada.
+Cavernas sombrias abaixo dos desertos, com ruínas de carvalho escuro, templos e altares de antigos cultos.
+</details>
 
 <aside class="wiki-callout warning" markdown="1">
-<b>Atenção!</b> A nova geração aparece em regiões ainda não exploradas. Áreas que já foram geradas não serão automaticamente substituídas.
+<b>Atenção!</b> As novas gerações aparecem em áreas ainda não exploradas.
 </aside>
 
 <details class="wiki-details" markdown="1">

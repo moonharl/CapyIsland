@@ -9,16 +9,12 @@ status: ""
 ---
 ### <span class="wiki-tone wiki-brown">Funcionalidade</span>
 
-É um sistema que guarda seus itens em um baú após a morte. Em situações em que a segunda chance está ativa, serão informadas também as coordenadas do local de morte.
-
-Para recuperar os itens, basta retornar ao local e tocar no baú para abri-lo. O baú possui espaço para 200 slots de inventário.
+Ative o seguro de vida no SmartCapy para guardar seus itens em um baú após morrer. Você receberá as coordenadas da morte; retorne e interaja com o baú para recuperar o inventário.
 
 <aside class="wiki-callout tip" markdown="1">
-<b>QoL: </b>Um feixe de luz ao se aproximar do baú ajuda a encontrá-lo. Você também pode personalizar a aparência de sua segunda chance através dos cosméticos.
+<b>QoL:</b> O baú emite um feixe de luz quando você se aproxima e pode receber [cosméticos]({{ '/wiki/cosmeticos.html' | relative_url }}).
 </aside>
 
-Você pode conferir os cosméticos disponíveis em [Cosméticos]({{ '/wiki/cosmeticos.html' | relative_url }}) e salvar a localização através dos [Waypoints]({{ '/wiki/waypoints.html' | relative_url }}).
-
 <aside class="wiki-callout warning" markdown="1">
-<b>Atenção!</b> Qualquer jogador pode abrir o baú caso o encontre. Recupere todos os itens antes de sair: a abertura inicia o processo de desaparecimento do baú.
+<b>Atenção!</b> Qualquer morador pode abrir o baú. Recupere seus itens antes de sair, pois ele desaparece após a abertura.
 </aside>

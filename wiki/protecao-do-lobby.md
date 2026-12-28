@@ -7,22 +7,16 @@ category: "Primeiros passos"
 icon: "🛟"
 status: ""
 ---
-### <span class="wiki-tone wiki-brown">Funcionalidade</span>
+### <span class="wiki-tone wiki-brown">Zona segura</span>
 
-O lobby é protegido em um raio de 210 blocos, medido a partir do centro da zona de proteção.
+O lobby é protegido em um raio de 210 blocos. Ao entrar, você passa para o modo aventura e, ao sair, volta ao sobrevivência. Monstros e pérolas do fim são removidos da região.
 
-Ao entrar, moradores passam para o modo <span class="wiki-tone wiki-yellow-bg"><code>aventura</code></span>. Ao sair, retornam ao modo <span class="wiki-tone wiki-yellow-bg"><code>sobrevivência</code></span>.
+### <span class="wiki-tone wiki-brown">Moedas e caixotes</span>
 
-Monstros e entidades classificadas como perigosas são removidos periodicamente; pérolas do fim também são bloqueadas pela proteção. O lobby possui um bioma próprio para reduzir o spawn natural de criaturas hostis.
+Espalhados pela zona segura, você encontrará CapyCoins e caixotes de frutas! Basta passar por cima deles para coletar a recompensa. Eles reaparecem após aproximadamente 7–8 minutos.
 
-### <span class="wiki-tone wiki-brown">Cubitos</span>
+Os caixotes podem conter cocos, maçãs, fatias de melancia, frutas vermelhas, abóboras, cenouras e, mais raramente, alimentos dourados ou frutas luminosas.
 
-Além da proteção convencional, Cubitos não podem iniciar ou continuar trabalhos destrutivos dentro do raio horizontal de 210 blocos em torno do centro do lobby. Também respeitam um raio horizontal de 48 blocos ao redor de caixas postais registradas.
-
-<aside class="wiki-callout tip" markdown="1">
-<b>QoL: </b>Para testar ferramentas ou deixar seu Cubito trabalhando, saia da região protegida.
+<aside class="wiki-callout warning" markdown="1">
+<b>Atenção!</b> Cubitos não podem destruir blocos na zona segura ou em até 48 blocos de caixas postais registradas.
 </aside>
-
-### <span class="wiki-tone wiki-brown">Por que a proteção?</span>
-
-Não confiamos nos nossos moradores.

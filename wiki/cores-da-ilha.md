@@ -7,11 +7,11 @@ category: "Recursos da ilha"
 icon: "🎨"
 status: ""
 ---
-### <span class="wiki-tone wiki-brown">Paleta de cores</span>
+### <span class="wiki-tone wiki-brown">Novas cores</span>
 
-Além das 16 cores do Minecraft, a ilha possui outras 16 cores para dar um toque a mais às suas construções.
+Além das 16 cores vanilla, a ilha possui outras 16 para decorar suas construções!
 
-| Cores adicionais | |
+| | |
 |---|---|
 | Âmbar | Aqua |
 | Bege | Coral |
@@ -22,12 +22,4 @@ Além das 16 cores do Minecraft, a ilha possui outras 16 cores para dar um toque
 | Ardósia | Bronzeado |
 | Verde-azulado | Verdejante |
 
-### <span class="wiki-tone wiki-brown">Blocos coloridos</span>
-
-As cores podem ser encontradas em famílias de lã, concreto, terracota, terracota vitrificada e carpete. A ilha também possui lajes e escadas de concreto e lã, ampliando as possibilidades de decoração.
-
-Use os corantes nas receitas disponíveis ou tinja a água de um caldeirão para criar [pincéis de tinta]({{ '/wiki/pinceis-de-tinta.html' | relative_url }}). O cortador de pedras possui receitas para diversas variantes.
-
-<aside class="wiki-callout tip" markdown="1">
-<b>QoL: </b>Para mudar só a cor de uma construção existente, experimente um pincel de tinta em vez de substituir os blocos um a um.
-</aside>
+As cores estão disponíveis em famílias de lã, concreto, carpete, terracota e terracota vitrificada, incluindo lajes e escadas compatíveis. Recolora os blocos utilizando [pincéis de tinta]({{ '/wiki/pinceis-de-tinta.html' | relative_url }}).

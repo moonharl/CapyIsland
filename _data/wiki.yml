@@ -50,8 +50,8 @@
     "title": "Vida na ilha",
     "items": [
       {
-        "title": "Moradores",
-        "path": "/wiki/moradores.html",
+        "title": "Residentes",
+        "path": "/wiki/residentes.html",
         "icon": "&#xF150;",
         "status": ""
       },
@@ -72,12 +72,6 @@
         "path": "/wiki/minigames.html",
         "icon": "🎮",
         "status": "Em revisão"
-      },
-      {
-        "title": "Arcade",
-        "path": "/wiki/arcade.html",
-        "icon": "🎮",
-        "status": ""
       },
       {
         "title": "Cosméticos",
@@ -172,30 +166,6 @@
         "path": "/wiki/geracao-de-mundo.html",
         "icon": "🗺️",
         "status": ""
-      },
-      {
-        "title": "Aether",
-        "path": "/wiki/aether.html",
-        "icon": "☁️",
-        "status": ""
-      },
-      {
-        "title": "Abyssal",
-        "path": "/wiki/abyssal.html",
-        "icon": "🌊",
-        "status": ""
-      },
-      {
-        "title": "Candy",
-        "path": "/wiki/candy.html",
-        "icon": "🍬",
-        "status": "Em desenvolvimento"
-      },
-      {
-        "title": "Hollow",
-        "path": "/wiki/hollow.html",
-        "icon": "🕯️",
-        "status": "Em desenvolvimento"
       },
       {
         "title": "Criaturas",

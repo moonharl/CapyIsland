@@ -9,17 +9,12 @@ status: ""
 ---
 ### <span class="wiki-tone wiki-brown">Funcionalidade</span>
 
-Visite Pietro e peça uma leitura do Oráculo. Ele embaralhará as cartas e permitirá que você escolha entre três cartas viradas. Cada uma carrega um efeito diferente; nem todas são vantajosas!
+Visite Pietro e escolha uma entre três cartas viradas. Cada carta tem um efeito diferente e pode trazer benefícios ou efeitos negativos.
 
-- Uma leitura por dia do Minecraft (ciclo de 24.000 ticks).
-- A carta permanece ativa por até 72.000 ticks de jogo, aproximadamente 60 minutos a 20 TPS.
-- Uma leitura nova pode exigir abandonar a anterior, caso ainda esteja ativa.
+Uma leitura por dia do Minecraft. A carta dura até 60 minutos de jogo; trocar de carta pode exigir abandonar a anterior.
 
-<aside class="wiki-callout warning" markdown="1">
-<b>Atenção!</b> O tempo acompanha o relógio do mundo e não necessariamente a hora real. A leitura do mesmo dia mostra a carta já escolhida.
-</aside>
-
-## Cartas
+<details class="wiki-details" markdown="1">
+<summary><span class="wiki-tone wiki-green-bg"><code>🔮</code></span><b> Todas as cartas</b></summary>
 
 | Carta | Efeito |
 | --- | --- |
@@ -45,7 +40,4 @@ Visite Pietro e peça uma leitura do Oráculo. Ele embaralhará as cartas e perm
 | O Sol | Quatro corações extras |
 | O Julgamento | Pressa II e 10% de chance de desgaste extra |
 | O Mundo | Velocidade I, Pressa I e Resistência I |
-
-<aside class="wiki-callout tip" markdown="1">
-<b>QoL: </b>Bônus de mineração respeitam ferramentas e condições da atividade. Aproveite uma carta favorável para planejar sua próxima aventura!
-</aside>
+</details>

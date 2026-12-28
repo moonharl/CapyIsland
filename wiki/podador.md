@@ -9,21 +9,12 @@ status: ""
 ---
 ### <span class="wiki-tone wiki-brown">Funcionalidade</span>
 
-A ilha possui árvores enormes. E se você quiser recolher apenas as folhas delas?
-
-Quebre um bloco de vegetação compatível para coletar os vizinhos do mesmo tipo de uma só vez!
+Recolha blocos de vegetação conectados. Utilize uma tesoura para folhas e teias, ou uma enxada para feno e blocos de fungos.
 
 <aside class="wiki-callout tip" markdown="1">
-<b>QoL: </b>Para usar a mecânica, <span class="wiki-tone wiki-brown-bg"><code>quebre um bloco</code></span> enquanto <span class="wiki-tone wiki-brown-bg"><code>agachado</code></span> usando uma <span class="wiki-tone wiki-brown-bg"><code>enxada ou tesoura</code></span>.
-</aside>
-
-- <b>Tesoura:</b> folhas, teias, feno e blocos de fungos compatíveis. Inclui folhas de Skyroot, douradas e de cristal.
-- <b>Enxada:</b> blocos de feno, fungos do Nether e fungos distorcidos compatíveis.
-
-<aside class="wiki-callout warning" markdown="1">
-<b>Atenção!</b> O limite configurado é de 128 blocos com tesoura e 64 com enxada. Isso evita sobrecarga do servidor.
+<b>QoL:</b> Quebre o bloco agachado com a ferramenta adequada.
 </aside>
 
 <aside class="wiki-callout warning" markdown="1">
-<b>Atenção!</b> A durabilidade é consumida de acordo com os blocos quebrados.
+<b>Atenção!</b> Limite de 128 blocos com tesoura e 64 com enxada. A ferramenta perde durabilidade de acordo com os blocos quebrados.
 </aside>
