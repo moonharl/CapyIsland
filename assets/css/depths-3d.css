@@ -1,0 +1,20 @@
+.depths-prototype { background: #080a0a; color: #e7e3d7; overflow: hidden; }
+.depths-prototype .special-main { padding: 0; }
+.depths-3d { position: relative; width: 100%; height: 100vh; height: 100dvh; overflow: hidden; background: #080a0a; isolation: isolate; }
+.depths-3d canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: none; }
+.depths-3d canvas:active { cursor: grabbing; }
+.depths-hud { position: absolute; inset: 0 0 auto; display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: 1rem; background: linear-gradient(#080a0aeb,transparent); font-size: .8rem; }
+.depths-hud > span { text-align: center; letter-spacing: .08em; color: #e9cf92; }
+.depths-hud small { display: block; color: #b1b0a6; font-size: .65rem; letter-spacing: .06em; }
+.depths-hud a, .depths-hud button { color: #eee9da; background: #141818dc; border: 1px solid #666b61; padding: .5rem .65rem; text-decoration: none; font-size: .75rem; }
+.depths-inventory { position: absolute; top: 4.8rem; left: 1rem; padding: .4rem .7rem; background: #151b19d9; border: 1px solid #55594e; font-size: .75rem; color: #e9cf92; pointer-events: none; }
+.depths-points { position: absolute; inset: 0; pointer-events: none; }
+.depths-point { position: absolute; transform: translate(-50%,-50%); display: flex; align-items: center; gap: .45rem; min-height: 44px; padding: .4rem .7rem; background: #121917df; border: 1px solid #e7cc87; color: #fff0c6; white-space: nowrap; font-size: .72rem; cursor: pointer; pointer-events: auto; box-shadow: 0 0 18px #e1b44b55; }
+.depths-point::before { content: ''; width: 9px; height: 9px; transform: rotate(45deg); background: #f3d58e; box-shadow: 0 0 9px #f3d58e; }
+.depths-point:hover, .depths-point:focus-visible { background: #62512a; }
+.depths-message { position: absolute; inset: auto 1rem max(1rem,env(safe-area-inset-bottom)); margin: auto; max-width: 650px; padding: .75rem 1rem; background: #101615e8; border: 1px solid #62695d; border-left: 3px solid #d7b86a; pointer-events: none; font-size: .8rem; line-height: 1.5; }
+.depths-message [data-location] { color: #e9cf92; margin-bottom: .25rem; }
+.depths-error { position: absolute; inset: 30% 1rem auto; text-align: center; padding: 1.5rem; background: #181a19; border: 1px solid #777; }
+.depths-error a { display: block; margin-top: 1rem; }
+.depths-demo-link { position: fixed; z-index: 51; top: .75rem; right: .75rem; font-size: .8rem; background: #151a19e8; border-color: #9a946e; border-bottom-color: #66614a; }
+@media (max-width: 480px) { .depths-hud { padding: .6rem; } .depths-hud a, .depths-hud button { padding: .5rem; font-size: .68rem; } .depths-hud > span { font-size: .7rem; } .depths-hud small { font-size: .57rem; } .depths-inventory { top: 3.9rem; left: .6rem; } .depths-message { inset-inline: .6rem; font-size: .73rem; } .depths-point { font-size: .66rem; } }

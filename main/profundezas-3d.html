@@ -1,0 +1,23 @@
+---
+layout: special
+title: PROFUNDEZAS 3D
+special: true
+variant: depths-prototype
+---
+<link rel="stylesheet" href="{{ '/assets/css/depths-3d.css' | relative_url }}">
+<section class="depths-3d" data-depths-3d aria-label="Protótipo 3D das Profundezas">
+  <canvas tabindex="0" aria-label="Cenário tridimensional. Arraste para olhar ou use as setas do teclado."></canvas>
+  <div class="depths-points" data-points></div>
+  <header class="depths-hud">
+    <a href="{{ '/main/profundezas.html' | relative_url }}">‹ Voltar</a>
+    <span>PROFUNDEZAS <small>PROTÓTIPO 3D</small></span>
+    <button type="button" data-restart>Reiniciar</button>
+  </header>
+  <aside class="depths-inventory"><span data-key>Chave: —</span></aside>
+  <div class="depths-message" role="status" aria-live="polite">
+    <p data-location>Entrada</p>
+    <p data-message>Arraste para olhar ao redor. Toque nos pontos luminosos para investigar ou avançar.</p>
+  </div>
+  <div class="depths-error" data-error hidden>Não foi possível iniciar o cenário 3D. Verifique se o navegador possui suporte a WebGL. <a href="{{ '/main/profundezas.html' | relative_url }}">Voltar ao jogo original</a></div>
+</section>
+<script src="{{ '/assets/js/depths-3d.js' | relative_url }}" defer></script>

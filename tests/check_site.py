@@ -56,7 +56,7 @@ for page in public:
         if target.is_dir():
             target /= 'index.html'
         assert target.exists(), f"Link local quebrado: {page}: {ref}"
-special = [ROOT / 'main' / name for name in ('C-637.html', 'PbQdphLvY.html', 'projeto.html', 'timer.html', 'profundezas.html')]
+special = [ROOT / 'main' / name for name in ('C-637.html', 'PbQdphLvY.html', 'projeto.html', 'timer.html', 'profundezas.html', 'profundezas-3d.html')]
 special += [ROOT / 'internal/index.html', *sorted((ROOT / 'internal/src').glob('*.html'))]
 for page in special:
     source = page.read_text(encoding='utf-8')
@@ -82,3 +82,6 @@ assert 'opacity: .7' in (ROOT / 'assets/css/site.css').read_text()
 assert '.site-header { background: #080808; color: #fff;' in (ROOT / 'assets/css/site.css').read_text()
 
 assert '.wiki-navigation a .capy-glyph, .wiki-grid li a .capy-glyph, .wiki-article h1 .capy-glyph { width: 2em; height: 2em;' in (ROOT / 'assets/css/site.css').read_text()
+
+assert 'profundezas-3d.html' in (ROOT / 'main/profundezas.html').read_text()
+assert 'assets/js/depths-3d.js' in (ROOT / 'main/profundezas-3d.html').read_text()
