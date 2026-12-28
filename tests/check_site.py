@@ -78,5 +78,7 @@ print(f'OK: {len(public)} páginas públicas e {len(special)} páginas especiais
 
 assert (ROOT / 'assets/glyphs/glyph_F1.webp').exists()
 assert (ROOT / 'glyphs/index.html').exists()
-assert 'opacity: .4' in (ROOT / 'assets/css/site.css').read_text()
+assert 'opacity: .7' in (ROOT / 'assets/css/site.css').read_text()
 assert '.site-header { background: #080808; color: #fff;' in (ROOT / 'assets/css/site.css').read_text()
+
+assert '.wiki-navigation a .capy-glyph, .wiki-grid li a .capy-glyph, .wiki-article h1 .capy-glyph { width: 2em; height: 2em;' in (ROOT / 'assets/css/site.css').read_text()

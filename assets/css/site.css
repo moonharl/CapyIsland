@@ -101,7 +101,7 @@ img { display: block; max-width: 100%; height: auto; }
 .newsTitle h1 { font-family: Minecrafter, Monocraft, monospace; color: #656462; }
 .newsBar { background: #6c6b69; color: white; text-align: right; padding: .75rem var(--space); }
 .newsDescription { padding: var(--space); }
-.newsDescription img { width: min(100%, 320px); height: auto; opacity: .4; }
+.newsDescription img { width: min(100%, 320px); height: auto; opacity: .7; }
 .newsDescription hr, .newsBreakbar { border: 0; height: 6px; background: #babab8; margin: 2rem 0; }
 .newsSubtitle { text-align: center; color: #42413f; }
 .edition-nav { width: min(calc(100% - 2 * var(--space)), var(--content-width)); margin: 0 auto 3rem; text-align: center; }
@@ -148,7 +148,7 @@ img { display: block; max-width: 100%; height: auto; }
 .wiki-sidebar input { display: block; width: 100%; min-height: 44px; margin: .45rem 0 1.5rem; font: inherit; color: var(--ink); border: 2px solid #8d8d82; background: white; padding: .5rem; }
 .wiki-navigation h2 { font-size: .85rem; color: var(--gold); margin: 1rem 0 .35rem; }
 .wiki-navigation ul, .wiki-grid ul { list-style: none; margin: 0; padding: 0; }
-.wiki-navigation a { display: block; font-size: .85rem; padding: .45rem .35rem; text-decoration: none; }
+.wiki-navigation a { display: flex; align-items: center; gap: .4em; font-size: .85rem; padding: .45rem .35rem; text-decoration: none; }
 .wiki-navigation a:hover, .wiki-navigation a[aria-current="page"] { background: #414039; color: var(--gold); }
 .wiki-article { background: white; border: 1px solid #dad9d2; box-shadow: 0 3px 0 #deddd7; padding: var(--space); min-width: 0; }
 .wiki-article h1 { margin-bottom: 1.25rem; }
@@ -186,3 +186,7 @@ img { display: block; max-width: 100%; height: auto; }
 .glyph-tile:hover { border-color: #b59e33; background: #f9f4dc; }
 .glyph-tile .capy-glyph { font-size: 32px; }
 .glyph-example { display: flex; justify-content: center; align-items: center; gap: .5rem; margin: 1rem 0; }
+
+.wiki-navigation a > span[aria-hidden="true"], .wiki-grid li a > span[aria-hidden="true"], .wiki-article h1 > span[aria-hidden="true"] { display: inline-flex; align-items: center; justify-content: center; width: 1.75em; height: 1.75em; flex-shrink: 0; line-height: 1; }
+.wiki-navigation a .capy-glyph, .wiki-grid li a .capy-glyph, .wiki-article h1 .capy-glyph { width: 2em; height: 2em; vertical-align: middle; }
+.wiki-article h1 { display: flex; align-items: center; gap: .4em; }
