@@ -7,6 +7,7 @@
   const gl = canvas.getContext('webgl', { antialias: true, alpha: false, powerPreference: 'low-power' });
   if (!gl) { error.hidden = false; return; }
   const vertex = `
+    precision mediump float;
     attribute vec3 aPosition;
     attribute vec3 aNormal;
     attribute vec4 aMaterial;
