@@ -1,7 +1,8 @@
-<section class="terminal-frame" data-terminal data-audio="{{ '/internal/src/lotus.mp3' | relative_url }}">
+<section class="terminal-frame" data-terminal>
   <div class="terminal-screen">
+    <audio data-boot-audio preload="auto" src="{{ '/internal/src/lotus.mp3' | relative_url }}"></audio>
     <div class="terminal-hud" hidden>TERMINAL-CI-LTS-ENT-1998-v.2.314.1</div>
-    <button class="terminal-power" type="button" data-power>INICIAR</button>
+    <button class="terminal-power" type="button" data-power data-silent>INICIAR</button>
     <pre class="terminal-intro" data-intro hidden>
  __         ______     ______   __  __     ______        ______     __   __     ______  
 /\ \       /\  __ \   /\__  _\ /\ \/\ \   /\  ___\      /\  ___\   /\ "-.\ \   /\__  _\ 

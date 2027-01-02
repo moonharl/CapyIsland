@@ -1,0 +1,24 @@
+{% assign comments = site.data.journal_comments %}
+{% if comments.enabled and comments.category_id != '' %}
+<section class="journal-comments" aria-label="Curtidas e comentários">
+  <h2>CURTIDAS E COMENTÁRIOS</h2>
+  <p>Reaja à edição ou participe da conversa com sua conta do GitHub.</p>
+  <div class="giscus"></div>
+  <script src="https://giscus.app/client.js"
+    data-repo="{{ comments.repo | escape }}"
+    data-repo-id="{{ comments.repo_id | escape }}"
+    data-category="{{ comments.category | escape }}"
+    data-category-id="{{ comments.category_id | escape }}"
+    data-mapping="specific"
+    data-term="Jornal Capy — Edição {{ page.edition }}"
+    data-strict="1"
+    data-reactions-enabled="1"
+    data-emit-metadata="0"
+    data-input-position="bottom"
+    data-theme="light"
+    data-lang="pt"
+    data-loading="lazy"
+    crossorigin="anonymous"
+    async></script>
+</section>
+{% endif %}

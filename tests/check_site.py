@@ -90,3 +90,11 @@ assert '.wiki-navigation a .capy-glyph, .wiki-grid li a .capy-glyph, .wiki-artic
 
 assert 'profundezas-3d.html' in (ROOT / 'main/profundezas.html').read_text()
 assert 'assets/js/depths-3d.js' in (ROOT / 'main/profundezas-3d.html').read_text()
+
+css = (ROOT / 'assets/css/site.css').read_text()
+assert '.slide img { object-fit: cover;' in css
+assert 'object-fit: cover; object-position: center;' in css
+special_css = (ROOT / 'assets/css/special.css').read_text()
+assert 'animation: bubble 12s linear infinite' in special_css
+assert 'data-boot-audio' in (ROOT / 'internal/src/teste.html').read_text()
+assert 'contextmenu' in (ROOT / 'assets/js/site.js').read_text()

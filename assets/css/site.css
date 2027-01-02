@@ -52,9 +52,9 @@ img { display: block; max-width: 100%; height: auto; }
 .pixel-button:active { transform: translateY(4px); box-shadow: 0 1px var(--gold-shadow), 0 0 0 2px #482a0b; }
 .home-hero { min-height: 530px; display: flex; align-items: center; background: linear-gradient(90deg, #000a 0%, #0005 47%, #0001 100%), url('https://i.imgur.com/zBb825p.jpeg') center / cover no-repeat, #2a493f; padding: var(--space); }
 .hero-copy { width: min(100%, 1100px); margin: auto; text-shadow: 2px 2px #191917; }
-.hero-copy h1 { margin-bottom: 1rem; }
-.hero-copy p { margin: .5rem 0; }
-.hero-copy .pixel-button { margin-top: 1.6rem; text-shadow: none; }
+.hero-copy h1 { font-size: clamp(1.2rem, 2.5vw, 1.75rem); margin-bottom: .8rem; }
+.hero-copy p { font-size: .9rem; margin: .45rem 0; }
+.hero-copy .pixel-button { margin-top: 1.25rem; padding: .42rem .95rem; font-size: .82rem; text-shadow: none; }
 .secret-link { text-decoration: none; }
 .home-news { padding: 3rem var(--space); text-align: center; }
 .home-news > h2 { margin-bottom: 2rem; }
@@ -74,14 +74,15 @@ img { display: block; max-width: 100%; height: auto; }
 .carousel-track { position: relative; aspect-ratio: 16/9; overflow: hidden; background: #252525; }
 .slide { position: absolute; inset: 0; display: flex; justify-content: center; align-items: center; opacity: 0; visibility: hidden; transition: opacity .4s ease; }
 .slide.active { opacity: 1; visibility: visible; z-index: 1; }
-.slide img, .slide a { width: 100%; height: 100%; object-fit: contain; }
+.slide img, .slide a { display: block; width: 100%; height: 100%; }
+.slide img { object-fit: cover; object-position: center; }
 .slide figcaption { position: absolute; inset: auto 0 0; background: #000b; color: white; font-size: clamp(.7rem, 2vw, .9rem); padding: .55rem; text-align: center; }
 .arrow { border: 2px solid #aaa; background: #292929; color: white; min-width: 40px; min-height: 44px; font-size: 1.55rem; padding: 0 .4rem; }
 .arrow:hover { background: #49483b; color: var(--gold); }
 .arrow:active { transform: translateY(2px); }
 
 .theme-paper { background: var(--paper); color: var(--ink); }
-.update-hero { width: 100%; max-height: 560px; object-fit: contain; background: #111; }
+.update-hero { display: block; width: 100%; height: clamp(180px, 56.25vw, 560px); object-fit: cover; object-position: center; background: #111; }
 .update-heading { padding: 2rem var(--space) 1rem; text-align: center; }
 .category { display: inline-block; background: #111; color: #fff; padding: .25rem .7rem; margin-bottom: .9rem; font-size: .85rem; }
 .subtitle { color: #666; margin-top: .5rem; }
@@ -139,7 +140,7 @@ img { display: block; max-width: 100%; height: auto; }
   .newspaper { margin: 1rem auto; }
 }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
 .wiki-shell { width: min(calc(100% - 2 * var(--space)), 1220px); margin: 2.5rem auto; display: grid; grid-template-columns: minmax(220px, 280px) minmax(0, 1fr); gap: 2rem; align-items: start; }
 .wiki-sidebar { background: #252522; color: white; padding: 1.25rem; border-bottom: 4px solid #111; }
@@ -200,3 +201,12 @@ img { display: block; max-width: 100%; height: auto; }
 .wiki-details table { margin-top: .75rem; }
 .wiki-article td[align="center"], .wiki-article td[style*="text-align: center"] { white-space: nowrap; }
 @media (max-width: 600px) { .wiki-article th, .wiki-article td { padding: .4rem .45rem; } }
+
+.site-main img, .special-main img { -webkit-user-drag: none; -webkit-touch-callout: none; }
+.journal-comments { padding: var(--space); border-top: 1px solid #babab8; background: #f3f3f3; color: #393939; }
+.journal-comments h2 { margin-bottom: .5rem; }
+.journal-comments p { font-size: .85rem; margin-bottom: 1rem; }
+.journal-comments .giscus { min-width: 0; }
+
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+input, textarea, select, [contenteditable="true"], [role="textbox"] { -webkit-user-select: text; user-select: text; -webkit-touch-callout: default; }

@@ -1,34 +1,85 @@
 (() => {
   'use strict';
   let context;
-  function clickSound() {
-    const AudioContext = window.AudioContext || window.webkitAudioContext;
-    if (!AudioContext) return;
+  let lastHover = 0;
+  const interactive = target => target instanceof Element ? target.closest('a[href], button:not(:disabled), summary, input[type="button"], input[type="submit"]') : null;
+  const editable = target => target instanceof Element && !!target.closest('input, textarea, select, [contenteditable="true"], [role="textbox"]');
+  function playInterfaceSound(kind) {
+    const Audio = window.AudioContext || window.webkitAudioContext;
+    if (!Audio) return;
     try {
-      context ||= new AudioContext();
-      if (context.state === 'suspended') context.resume().catch(() => {});
+      if (!context) {
+        if (kind === 'hover') return;
+        context = new Audio();
+      }
+      if (context.state !== 'running') {
+        if (kind === 'hover') return;
+        context.resume().catch(() => {});
+      }
       const t = context.currentTime;
-      const tone = context.createOscillator();
-      const volume = context.createGain();
-      tone.type = 'triangle';
-      tone.frequency.setValueAtTime(420, t);
-      tone.frequency.exponentialRampToValueAtTime(160, t + 0.055);
-      volume.gain.setValueAtTime(0.045, t);
-      volume.gain.exponentialRampToValueAtTime(0.001, t + 0.075);
-      tone.connect(volume).connect(context.destination);
-      tone.start(t);
-      tone.stop(t + 0.08);
-    } catch {  }
+      const hover = kind === 'hover';
+      const duration = hover ? .028 : .065;
+      const buffer = context.createBuffer(1, Math.ceil(context.sampleRate * duration), context.sampleRate);
+      const samples = buffer.getChannelData(0);
+      for (let i = 0; i < samples.length; i++) {
+        const time = i / context.sampleRate;
+        const decay = Math.exp(-time * (hover ? 135 : 78));
+        samples[i] = (Math.random() * 2 - 1) * decay;
+      }
+      const noise = context.createBufferSource(), filter = context.createBiquadFilter(), gain = context.createGain();
+      noise.buffer = buffer;
+      filter.type = 'bandpass';
+      filter.frequency.value = hover ? 2400 : 1250;
+      filter.Q.value = .85;
+      gain.gain.value = hover ? .045 : .17;
+      noise.connect(filter).connect(gain).connect(context.destination);
+      noise.start(t);
+      if (!hover) {
+        const tick = context.createOscillator(), envelope = context.createGain();
+        tick.type = 'triangle';
+        tick.frequency.setValueAtTime(260, t);
+        tick.frequency.exponentialRampToValueAtTime(105, t + .045);
+        envelope.gain.setValueAtTime(.065, t);
+        envelope.gain.exponentialRampToValueAtTime(.001, t + .055);
+        tick.connect(envelope).connect(context.destination);
+        tick.start(t); tick.stop(t + .06);
+      }
+    } catch {}
   }
-
-  const interactive = (event) => event.target.closest('a[href], button:not(:disabled), summary');
+  document.addEventListener('pointerover', event => {
+    if (event.pointerType !== 'mouse') return;
+    const control = interactive(event.target);
+    if (!control || control.hasAttribute('data-silent') || (event.relatedTarget instanceof Node && control.contains(event.relatedTarget))) return;
+    const now = performance.now();
+    if (now - lastHover < 85) return;
+    lastHover = now;
+    playInterfaceSound('hover');
+  }, { passive: true });
   document.addEventListener('pointerdown', event => {
-    const control = interactive(event);
-    if (event.isPrimary && event.button === 0 && control) clickSound();
+    const control = interactive(event.target);
+    if (event.isPrimary && event.button === 0 && control && !control.hasAttribute('data-silent')) playInterfaceSound('click');
   }, { passive: true });
   document.addEventListener('click', event => {
-    const control = interactive(event);
-    if (event.detail === 0 && control) clickSound();
+    const control = interactive(event.target);
+    if (event.detail === 0 && control && !control.hasAttribute('data-silent')) playInterfaceSound('click');
+  });
+  document.addEventListener('contextmenu', event => {
+    if (!editable(event.target)) event.preventDefault();
+  });
+  document.addEventListener('dragstart', event => {
+    if (event.target instanceof Element && event.target.closest('img, a[href]') && !editable(event.target)) event.preventDefault();
+  });
+  document.addEventListener('selectstart', event => {
+    if (!editable(event.target)) event.preventDefault();
+  });
+  document.addEventListener('copy', event => {
+    if (!editable(event.target)) event.preventDefault();
+  });
+  document.addEventListener('keydown', event => {
+    const key = event.key.toLowerCase();
+    const modifier = event.ctrlKey || event.metaKey;
+    if (key === 'f12' || (modifier && (key === 'u' || key === 's')) ||
+        (modifier && (event.shiftKey || event.altKey) && ['i', 'j', 'c'].includes(key))) event.preventDefault();
   });
 
   document.querySelectorAll('[data-carousel]').forEach(group => {

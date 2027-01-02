@@ -12,6 +12,7 @@ section: jornal
   <div class="newsDescription prose">
     {{ content }}
   </div>
+  {% include journal-comments.html %}
 </article>
 {% assign editions = site.pages | where: 'layout', 'journal' | sort: 'edition' | reverse %}
 <nav class="edition-nav" aria-label="Edições do jornal">

@@ -11,31 +11,42 @@
   let started = false;
   let busy = false;
   let password = false;
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
   async function print(message) {
     busy = true;
     input.disabled = true;
-    if (reduced) output.textContent += message;
-    else for (const char of message) {
-      output.textContent += char;
-      output.scrollTop = output.scrollHeight;
-      await sleep(15);
-    }
+    const submit = form.querySelector('button');
+    submit.disabled = true;
+    const chars = Array.from(message);
+    const start = performance.now();
+    let index = 0;
+    await new Promise(resolve => {
+      function tick(now) {
+        const end = Math.min(chars.length, Math.max(index + 1, Math.floor((now - start) / 15)));
+        output.textContent += chars.slice(index, end).join('');
+        index = end;
+        output.scrollTop = output.scrollHeight;
+        if (index < chars.length) requestAnimationFrame(tick);
+        else resolve();
+      }
+      requestAnimationFrame(tick);
+    });
+    submit.disabled = false;
     output.scrollTop = output.scrollHeight;
     busy = false;
     input.disabled = false;
-    if (matchMedia('(pointer: fine)').matches) input.focus();
+    if (matchMedia('(any-pointer: fine)').matches) input.focus({ preventScroll: true });
   }
   async function start() {
     if (started) return;
     started = true;
     power.hidden = true;
-    const audio = new Audio(root.dataset.audio);
+    const audio = root.querySelector('[data-boot-audio]');
     audio.volume = .9;
-    audio.play().catch(() => {});
+    audio.currentTime = 0;
     intro.hidden = false;
-    await sleep(reduced ? 10 : 4000);
+    audio.play().catch(() => {});
+    await sleep(4000);
     intro.hidden = true;
     hud.hidden = false;
     consoleView.hidden = false;
@@ -43,7 +54,13 @@
   }
   power.addEventListener('click', start);
   document.addEventListener('keydown', event => {
-    if (!started && event.key === 'Enter' && event.target !== power) start();
+    if (event.key === 'Enter' && !started && !event.repeat) {
+      event.preventDefault();
+      start();
+    }
+  });
+  root.addEventListener('click', event => {
+    if (started && !busy && !consoleView.hidden && matchMedia('(any-pointer: fine)').matches && !event.target.closest('button, input')) input.focus({ preventScroll: true });
   });
   const responses = {
     help: 'Comandos disponíveis:\n- iniciar\n- arquivos\n- login\n- clear',
